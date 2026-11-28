@@ -51,8 +51,20 @@ zip_contents_sha256 = e29d79f62c51a30a5e6477646e198f22f9718bd420ccabd9d1dbecdf02
 # branch's current tip, with the hashes below rebuilt, by build/bump-dev.sh.
 [dev]
 repo   = https://github.com/SeedSigner/seedsigner.git
-commit = ada81cde050e46c19cb6e3fa73872b73955a138c
+commit = 60987266d96dbffae696193f53518d28247d371f
 branch = dev
 
-zip_sha256          = 7c0e97fe8578739d0d63478f482b7807096b92aa9dfaefb9f99868f6c2d8fefd
-zip_contents_sha256 = fa54e7e32f8e3f0df28762c6af701b5818c521d16710324a42c979872557e3c6
+zip_sha256          = 3af9e5d9125247d848d64fde563da0dda932e55fe1124cbb19379d1cb5c2775f
+zip_contents_sha256 = 4ad0acb40adc02077e62ab7c824d9eca3bc27f63c058292a96836624e51253e6
+
+# Pull request #1088, proposed to SeedSigner and not yet merged.
+# https://github.com/SeedSigner/seedsigner/pull/1088
+[pr-1088]
+repo   = https://github.com/SeedSigner/seedsigner.git
+commit = fcbc202ae69d0a496b3c13b36ffb05b66dcb430d
+pr     = 1088
+title  = [security] Flag unverified multisig change and warn before skipping it
+deps   = dev
+
+zip_sha256          = e8f81f53ce74bd62b138ee0d2a9015d0b0e8e3496de49384073db11a7ba24d1e
+zip_contents_sha256 = 67547baaaa288ed5f290bc2124adef4c879d68e218b8761a014110752539d1df
