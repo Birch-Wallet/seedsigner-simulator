@@ -61,10 +61,10 @@ zip_contents_sha256 = 4ad0acb40adc02077e62ab7c824d9eca3bc27f63c058292a96836624e5
 # https://github.com/SeedSigner/seedsigner/pull/1088
 [pr-1088]
 repo   = https://github.com/SeedSigner/seedsigner.git
-commit = fcbc202ae69d0a496b3c13b36ffb05b66dcb430d
+commit = 29c43b45caa115b523728c7a4e2b915d6a01f135
 pr     = 1088
 title  = [security] Flag unverified multisig change and warn before skipping it
 deps   = dev
 
-zip_sha256          = e8f81f53ce74bd62b138ee0d2a9015d0b0e8e3496de49384073db11a7ba24d1e
-zip_contents_sha256 = 67547baaaa288ed5f290bc2124adef4c879d68e218b8761a014110752539d1df
+zip_sha256          = b80731354db9e3c19947ad779e77771a8c50cf9547678da0a0329b79b4f998fa
+zip_contents_sha256 = 8b13e27d28336e9453ea18b8050aa5f92fcd06ba2a2d901c358b0504703f5062
