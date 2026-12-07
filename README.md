@@ -13,7 +13,7 @@ Forked from [bitsagarob/seedsigner-simulator](https://github.com/bitsagarob/seed
 cut down to stock SeedSigner alone, and extended:
 
 - **Several firmwares.** The development branch by default, pinned at one
-  commit (`dev-6098726`); the 0.8.7 release (`?firmware=stock`); and, when any
+  commit (`dev-5f7bffd`); the 0.8.7 release (`?firmware=stock`); and, when any
   are pinned, SeedSigner pull requests for testing (`?firmware=pr-<N>`), each
   clearly marked as unreviewed. Chosen from the device panel. Each is its own reproducible zip with
   published hashes.
