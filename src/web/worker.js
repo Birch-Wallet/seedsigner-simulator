@@ -219,7 +219,7 @@ except BaseException:
 // release's commit, with its tag), the ref
 // that names the commit, and the remote it came from. That is upstream's own
 // local-checkout path, and it is only ever read by the version helper. A
-// release that hardcodes its version, as 0.8.7 does, never looks. Without
+// release that hardcodes its version, as 0.8.7 did, never looks. Without
 // build-info there is nothing to say, and nothing is written.
 async function checkout() {
   try {
@@ -822,7 +822,7 @@ Settings.set_value = _traced_set_value
 _report_network()
 
 # Which version the firmware says it is, as its own About screen will, for the
-# trace. Only newer firmware has the helper; a release that hardcodes its version
+# trace. Only firmware with the helper can say; 0.8.7 hardcoded its version and
 # has nothing to ask.
 try:
     from seedsigner.helpers.version import Version as _Version

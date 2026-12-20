@@ -193,12 +193,14 @@ fi
 # The rest are pinned here, at the versions each firmware's requirements.txt
 # names.
 #
-# stock (0.8.7): embit 0.8.0, qrcode 7.3.1 and urtypes 1.0.1, all from PyPI.
+# stock (0.8.8): embit 0.8.0; qrcode 8.0, the sdist whose sha256 its own
+# hash-locked requirements.txt lists; and urtypes at the commit it pins as a
+# GitHub archive, fetched with git for the reason git_checkout gives below.
 
 read -r -d '' DEPENDENCIES_STOCK <<'DEPS' || true
 pypi|embit|embit|0.8.0|https://files.pythonhosted.org/packages/83/88/b054b00ade6d2a41749e15976cdcec4b7ec4656ac1cb917ce3de395528d1/embit-0.8.0.tar.gz|8bf4b10073c67400370ce523fb16f035fe759f6fdd987c579bdcc268d75ed770|embit-0.8.0/src
-pypi|qrcode|qrcode|7.3.1|https://files.pythonhosted.org/packages/94/9f/31f33cdf3cf8f98e64c42582fb82f39ca718264df61957f28b0bbb09b134/qrcode-7.3.1.tar.gz|375a6ff240ca9bd41adc070428b5dfc1dcfbb0f2507f1ac848f6cded38956578|qrcode-7.3.1
-pypi|urtypes|urtypes|1.0.1|https://files.pythonhosted.org/packages/60/43/f4acb0faf63bb92070760a3039a8cae1a88c46947c71e77e99a03e196ea5/urtypes-1.0.1.tar.gz|4f1cd0ef34c21ae6f408520ecd9de0d2d157ee885b94ad9e6481cfbb3838558e|urtypes-1.0.1/src
+pypi|qrcode|qrcode|8.0|https://files.pythonhosted.org/packages/d7/db/6fc9631cac1327f609d2c8ae3680ecd987a2e97472437f2de7ead1235156/qrcode-8.0.tar.gz|025ce2b150f7fe4296d116ee9bad455a6643ab4f6e7dce541613a4758cbce347|qrcode-8.0
+git|urtypes|urtypes|7fb280eab3b3563dfc57d2733b0bf5cbc0a96a6a|https://github.com/selfcustody/urtypes.git|7fb280eab3b3563dfc57d2733b0bf5cbc0a96a6a|src
 DEPS
 
 # dev: embit 0.8.0 as before; qrcode 8.0, the sdist whose sha256 dev's own

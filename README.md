@@ -6,14 +6,14 @@ keyboard, the camera is your webcam.
 
 By default it runs one pinned commit of SeedSigner's **development branch**:
 what the project has merged since its last release, as its developers are
-testing it. Or, if you choose it, stock SeedSigner **0.8.7**, exactly as the
+testing it. Or, if you choose it, stock SeedSigner **0.8.8**, exactly as the
 SeedSigner project publishes it.
 
 Forked from [bitsagarob/seedsigner-simulator](https://github.com/bitsagarob/seedsigner-simulator),
 cut down to stock SeedSigner alone, and extended:
 
 - **Several firmwares.** The development branch by default, pinned at one
-  commit (`dev-5f7bffd`); the 0.8.7 release (`?firmware=stock`); and, when any
+  commit (`dev-cffdf24`); the 0.8.8 release (`?firmware=stock`); and, when any
   are pinned, SeedSigner pull requests for testing (`?firmware=pr-<N>`), each
   clearly marked as unreviewed. Chosen from the device panel. Each is its own reproducible zip with
   published hashes.
@@ -23,7 +23,7 @@ cut down to stock SeedSigner alone, and extended:
   warning edges, scrolling labels, the PSBT overview, animated QRs and the camera
   preview. Toast threads are supported too, though stock firmware only raises
   microSD toasts, which never appear here.
-- **Every language.** All 21 of SeedSigner's translations, from Settings >
+- **Every language.** All 25 of SeedSigner's translations, from Settings >
   Language, with the fonts Chinese, Japanese, Korean, Arabic and Thai need
   fetched the first time they are drawn.
 - **Persistent Settings.** The firmware's own setting: on, your settings are

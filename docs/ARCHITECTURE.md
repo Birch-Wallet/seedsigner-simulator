@@ -2,7 +2,7 @@
 
 How real SeedSigner device firmware ends up running in a browser tab, and why the
 code looks the way it does. The firmware is one pinned commit of SeedSigner's
-development branch by default, or, if chosen, stock SeedSigner 0.8.7.
+development branch by default, or, if chosen, stock SeedSigner 0.8.8.
 
 The short version: the firmware's own Python runs under Pyodide in a Web Worker,
 its files unmodified, and three hardware seams are replaced at runtime from outside
@@ -361,8 +361,8 @@ Raspberry Pi. These are small, but each one is a hard failure without it:
   pull request (or detached at a release's commit, with its tag), the ref naming the commit, and the remote. A
   checkout dates itself by its newest `.py` file, and unpacking dated every file
   now, so they are all given the commit's own time, which build-info records.
-  Only the version helper reads any of it; 0.8.7 hardcodes its version and never
-  looks.
+  Only the version helper reads any of it; 0.8.7 hardcoded its version and never
+  looked, while 0.8.8 and dev use the helper.
 - **Persistent Settings, kept by the browser.** Off SeedSigner OS the firmware
   counts the microSD as always inserted and keeps `settings.json` in its working
   directory, which here is memory. The worker wraps `Settings.save` to hand each
