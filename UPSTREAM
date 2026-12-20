@@ -41,18 +41,18 @@
 # device.
 [stock]
 repo   = https://github.com/SeedSigner/seedsigner.git
-commit = e0a80d4b33b8eb7fb1e9fd14a27b7cd11c7d2cd6
-tag    = 0.8.7
+commit = 5f7bffd48e2ebbd279216b7e5977a5dee572c972
+tag    = 0.8.8
 
-zip_sha256          = 2654c7cc188f2b9186e6005e8db85da05e122762cd4d931422dc059d333fe5e7
-zip_contents_sha256 = e29d79f62c51a30a5e6477646e198f22f9718bd420ccabd9d1dbecdf02c03ba4
+zip_sha256          = cd5dfab90d0d132ed7a50e5ba7c48544514f511c8f974eb50f086184e39c3839
+zip_contents_sha256 = f1e3fe126efb5a41ffdf330c22e224e2ef977ded931d04788547389b40622153
 
 # SeedSigner's development branch, at one commit: not a release. Moved to the
 # branch's current tip, with the hashes below rebuilt, by build/bump-dev.sh.
 [dev]
 repo   = https://github.com/SeedSigner/seedsigner.git
-commit = 5f7bffd48e2ebbd279216b7e5977a5dee572c972
+commit = cffdf248151ed1b7fc1984c5ee3aa198db756e3c
 branch = dev
 
-zip_sha256          = cd5dfab90d0d132ed7a50e5ba7c48544514f511c8f974eb50f086184e39c3839
-zip_contents_sha256 = f1e3fe126efb5a41ffdf330c22e224e2ef977ded931d04788547389b40622153
+zip_sha256          = cd3387ef9e6298897b83e72f85b973bdeef81a27711006b306335a572838eff6
+zip_contents_sha256 = b16efee5f14893c5f447196a2af378f83142d6191d2880161f00bb29fa798894

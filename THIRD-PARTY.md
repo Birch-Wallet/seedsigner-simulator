@@ -174,8 +174,8 @@ it fetches.
 **SeedSigner, MIT**
 
 * Repository: https://github.com/SeedSigner/seedsigner
-* Commit: `e0a80d4b33b8eb7fb1e9fd14a27b7cd11c7d2cd6` (tag `0.8.7`) in `seedsigner-stock.zip`;
-  `cfaf443a5f19e3a3e2b2c7be7572ae3924142c0e` (branch `dev`) in `seedsigner-dev.zip`,
+* Commit: `5f7bffd48e2ebbd279216b7e5977a5dee572c972` (tag `0.8.8`) in `seedsigner-stock.zip`;
+  `cffdf248151ed1b7fc1984c5ee3aa198db756e3c` (branch `dev`) in `seedsigner-dev.zip`,
   until `build/bump-dev.sh` moves it
 * In the zip as: `seedsigner/`, `main.py`, `LICENSE.md`
 
@@ -208,7 +208,7 @@ would change its published hash.
 **seedsigner-translations, MIT**
 
 * Repository: https://github.com/SeedSigner/seedsigner-translations
-* Commit: `708961a4163b1bd43eb15c4a26713649c63f6ccd`, the commit SeedSigner's own
+* Commit: `cd2c9fb3588606470e865478c9f91243fe0b6bce`, the commit SeedSigner's own
   tree pins for its `src/seedsigner/resources/seedsigner-translations` submodule
   at the firmware commit above (both pins name the same one today). The build
   reads it from there; nothing in this repository pins it separately. It fetches
@@ -235,7 +235,7 @@ To check the copy in a built zip against upstream directly:
 
 ```
 git clone https://github.com/SeedSigner/seedsigner.git upstream
-git -C upstream checkout e0a80d4b33b8eb7fb1e9fd14a27b7cd11c7d2cd6
+git -C upstream checkout 5f7bffd48e2ebbd279216b7e5977a5dee572c972
 mkdir extracted && cd extracted && unzip -q ../build/out/seedsigner-stock.zip && cd ..
 diff -rq upstream/src/seedsigner extracted/seedsigner
 ```
@@ -244,11 +244,11 @@ diff -rq upstream/src/seedsigner extracted/seedsigner
 
 Versions follow upstream's `requirements.txt` at each pinned commit.
 
-| Module in the zip | Distribution | stock (0.8.7) | dev | Licence |
+| Module in the zip | Distribution | stock (0.8.8) | dev | Licence |
 | --- | --- | --- | --- | --- |
 | `embit` | embit | 0.8.0 | 0.8.0 | MIT |
-| `qrcode` | qrcode | 7.3.1 | 8.0 | BSD-3-Clause |
-| `urtypes` | urtypes | 1.0.1 (PyPI) | commit `7fb280eab3b3563dfc57d2733b0bf5cbc0a96a6a` of https://github.com/selfcustody/urtypes | MIT |
+| `qrcode` | qrcode | 8.0 | 8.0 | BSD-3-Clause |
+| `urtypes` | urtypes | commit `7fb280eab3b3563dfc57d2733b0bf5cbc0a96a6a` of https://github.com/selfcustody/urtypes | commit `7fb280eab3b3563dfc57d2733b0bf5cbc0a96a6a` of https://github.com/selfcustody/urtypes | MIT |
 
 `qrcode`'s licence file is BSD-3-Clause for the package and additionally carries
 the MIT notice of `pyqrnative`, which parts of it were forked from.
